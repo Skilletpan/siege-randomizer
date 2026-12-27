@@ -1,0 +1,177 @@
+{
+  "AR": {
+    "name": "Assault Rifle",
+    "weapons": {
+      "416C": "416-C Carbine",
+      "552": "552 Commando",
+      "556": "556xi",
+      "AK12": "AK-12",
+      "AK74": "AK-74M",
+      "AR33": "AR33",
+      "ARX200": "ARX200",
+      "AUG": "AUG A2",
+      "C7E": "C7E",
+      "C8": "C8-SFW",
+      "COMMANDO9": "Commando 9",
+      "F2": "F2",
+      "F90": "F90",
+      "G36C": "G36C",
+      "L85": "L85A2",
+      "M4": "M4",
+      "M762": "M762",
+      "MK17": "Mk17 CQB",
+      "PARA308": "PARA-308",
+      "PCX33": "PCX-33",
+      "POF9": "POF-9",
+      "R4C": "R4-C",
+      "SC3000": "SC3000K",
+      "SPEAR": "Spear .308",
+      "TYPE89": "Type-89",
+      "V308": "V308",
+      "XK23": "XK23"
+    }
+  },
+  "DMR": {
+    "name": "Marksman Rifle",
+    "weapons": {
+      "417": "417",
+      "AR15": "AR-15.50",
+      "CAMRS": "CAMRS",
+      "MK14": "Mk 14 EBR",
+      "PMR90": "PMR90A2",
+      "SR25": "SR-25"
+    }
+  },
+  "HC": {
+    "name": "Hand Cannon",
+    "weapons": {
+      "GONNE6": "Gonne-6"
+    }
+  },
+  "HG": {
+    "name": "Handgun",
+    "weapons": {
+      "1911": "1911 TACOPS",
+      "D50": "D-50",
+      "GSH18": "GSh-18",
+      "LUISON": "Luison",
+      "M45": "M45 MEUSOC",
+      "MAG44": ".44 Mag Semi-Auto",
+      "MK1": "Mk1 9mm",
+      "P10": "P-10C",
+      "P12": "P12",
+      "P226": "P226 Mk 25",
+      "P229": "P229",
+      "P9": "P9",
+      "PMM": "PMM",
+      "PRB92": "PRB92",
+      "RG15": "RG15",
+      "SDP": "SDP 9mm",
+      "TACIT": "TACIT .45",
+      "USG57": "5.7 USG",
+      "USP40": "USP40",
+      "Q929": "Q-929"
+    }
+  },
+  "LMG": {
+    "name": "Light Machine Gun",
+    "weapons": {
+      "6P41": "6P41",
+      "ALDA": "ALDA 5.56",
+      "DP27": "DP27",
+      "G8": "G8A1",
+      "LMGE": "LMG-E",
+      "M249": "M249",
+      "M249SAW": "M249 SAW",
+      "T95": "T-95 LSW"
+    }
+  },
+  "MP": {
+    "name": "Machine Pistol",
+    "weapons": {
+      "BEARING9": "Bearing 9",
+      "C75": "C75 Auto",
+      "REAPER": "Reaper MK2",
+      "SMG11": "SMG-11",
+      "SMG12": "SMG-12",
+      "SPSMG9": "SPSMG9"
+    }
+  },
+  "REV": {
+    "name": "Revolver",
+    "weapons": {
+      "BAILIFF410": "Bailiff 410",
+      "KERATOS": "Keratos .357",
+      "LFP586": "LFP586",
+      "VENDETTA": ".44 Vendetta"
+    }
+  },
+  "SG": {
+    "name": "Shotgun",
+    "weapons": {
+      "CQB": "SG-CQB",
+      "FO12": "FO-12",
+      "ITA12L": "ITA12L",
+      "ITA12S": "ITA12S",
+      "M1014": "M1014",
+      "M590": "M590A1",
+      "M870": "M870",
+      "SUPER90": "Super 90",
+      "SASG12": "SASG-12",
+      "SUPERSHORTY": "Super Shorty",
+      "SIX12": "SIX12",
+      "SIX12SD": "SIX12 SD",
+      "SPAS12": "SPAS-12",
+      "SPAS15": "SPAS-15",
+      "SUPERNOVA": "SuperNova"
+    }
+  },
+  "SH": {
+    "name": "Shield",
+    "weapons": {
+      "SHIELD": "Ballistic Shield"
+    }
+  },
+  "SMG": {
+    "name": "Submachine Gun",
+    "weapons": {
+      "AUG": "AUG A3",
+      "C1": "9mm C1",
+      "FMG9": "FMG-9",
+      "K1A": "K1A",
+      "M12": "M12",
+      "MBZ19": "MBZ-19",
+      "MP5": "MP5",
+      "MP5K": "MP5K",
+      "MP5SD": "MP5SD",
+      "MP7": "MP7",
+      "MPX": "MPX",
+      "MX4": "Mx4 Storm",
+      "P10": "P10 RONI",
+      "P90": "P90",
+      "PDW9": "PDW9",
+      "SCORPION": "Scorpion EVO 3 A1",
+      "T5": "T-5 SMG",
+      "UMP45": "UMP45",
+      "UZK50": "UZK50Gi",
+      "VECTOR": "Vector .45 ACP",
+      "VSN": "9x19VSN"
+    }
+  },
+  "SR": {
+    "name": "Sniper Rifle",
+    "weapons": {
+      "CSRX300": "CSRX 300",
+      "OTS03": "OTs-03"
+    }
+  },
+  "SSG": {
+    "name": "Slug Shotgun",
+    "weapons": {
+      "ACS12": "ACS12",
+      "BOSG12": "BOSG.12.2",
+      "GLAIVE12": "Glaive-12",
+      "TCSG12": "TCSG12"
+    }
+  }
+}
