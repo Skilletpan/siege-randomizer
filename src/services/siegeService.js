@@ -15,7 +15,8 @@ export function registerSiegeObjects() {
   // Register weapons
   Object.entries(WEAPONS).forEach(([categoryKey, { weapons }]) => {
     Object.keys(weapons).forEach((weaponKey) => {
-      SiegeStore.weapons[weaponKey] = new Weapon(categoryKey, weaponKey);
+      const weapon = new Weapon(categoryKey, weaponKey);
+      SiegeStore.weapons[weapon.key] = weapon;
     });
   });
   console.debug(toRaw(SiegeStore.weapons));

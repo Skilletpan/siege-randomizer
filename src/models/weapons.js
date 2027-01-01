@@ -18,6 +18,9 @@ export default class Weapon {
     this.#weaponKey = weaponKey;
   }
 
+  /** @type {string} The full key of the weapon. */
+  get key() { return `${this.#categoryKey}.${this.#weaponKey}`; }
+
   /** @type {string} The key of the weapon class of the weapon. */
   get categoryKey() { return this.#categoryKey; }
 
